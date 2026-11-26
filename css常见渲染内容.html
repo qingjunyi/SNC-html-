@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS 属性声明示例</title>
+
+  <style>
+    /* 以下属性声明写在规则的大括号内使用；每行后面的注释说明该声明效果 */
+    .demo {
+      color: bisque; /* 设置文字颜色为米色 */
+      background-color: #333; /* 设置元素背景色为深灰色 */
+      background-image: url("bg.jpg"); /* 设置元素背景图片 */
+      background-size: cover; /* 让背景图片覆盖整个元素 */
+      background-position: center; /* 将背景图片居中显示 */
+      background-repeat: no-repeat; /* 禁止背景图片重复 */
+      font-family: Arial, sans-serif; /* 设置文字字体为 Arial，找不到时用无衬线字体 */
+      font-size: 24px; /* 设置文字大小为 24 像素 */
+      font-weight: bold; /* 设置文字加粗 */
+      font-style: italic; /* 设置文字斜体 */
+      line-height: 1.5; /* 设置行高为字体大小的 1.5 倍 */
+      text-align: center; /* 设置文字居中对齐 */
+      text-decoration: underline; /* 给文字添加下划线 */
+      text-transform: uppercase; /* 将文字转换为大写 */
+      letter-spacing: 1px; /* 设置字符间距为 1 像素 */
+      word-spacing: 2px; /* 设置单词间距为 2 像素 */
+      text-shadow: 1px 1px 2px #000; /* 给文字添加阴影 */
+      white-space: nowrap; /* 禁止文字自动换行 */
+      word-break: break-all; /* 允许在任意字符处换行 */
+      width: 200px; /* 设置元素宽度为 200 像素 */
+      height: 100px; /* 设置元素高度为 100 像素 */
+      min-width: 100px; /* 设置元素最小宽度为 100 像素 */
+      max-width: 100%; /* 设置元素最大宽度为父容器的 100% */
+      min-height: 50px; /* 设置元素最小高度为 50 像素 */
+      max-height: 500px; /* 设置元素最大高度为 500 像素 */
+      padding: 16px; /* 设置元素内边距为 16 像素 */
+      padding-top: 8px; /* 设置元素上内边距为 8 像素 */
+      margin: 20px auto; /* 设置上下外边距 20 像素、左右自动居中 */
+      margin-bottom: 10px; /* 设置元素下外边距为 10 像素 */
+      border: 1px solid #ccc; /* 设置 1 像素实线浅灰色边框 */
+      border-radius: 8px; /* 设置圆角半径为 8 像素 */
+      box-sizing: border-box; /* 让宽高包含内边距和边框 */
+      outline: 2px dashed red; /* 设置元素外轮廓为 2 像素红色虚线 */
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2); /* 给元素添加投影 */
+      display: flex; /* 将元素设为弹性布局容器 */
+      display: grid; /* 将元素设为网格布局容器 */
+      display: none; /* 隐藏元素且不占布局空间 */
+      display: block; /* 将元素设为块级显示 */
+      display: inline-block; /* 将元素设为行内块显示 */
+      flex-direction: row; /* 设置弹性子元素横向排列 */
+      flex-wrap: wrap; /* 允许弹性子元素换行 */
+      justify-content: center; /* 设置主轴方向子元素居中 */
+      align-items: center; /* 设置交叉轴方向子元素居中 */
+      gap: 20px; /* 设置弹性或网格子元素间距为 20 像素 */
+      flex: 1; /* 让弹性子元素占据剩余空间 */
+      order: 2; /* 设置弹性子元素的排列顺序 */
+      align-self: flex-end; /* 单独设置当前弹性子元素在交叉轴末端对齐 */
+      grid-template-columns: 1fr 1fr; /* 设置网格为两列等宽 */
+      grid-column: span 2; /* 让网格子元素横跨两列 */
+      place-items: center; /* 同时设置网格子元素水平和垂直居中 */
+      position: relative; /* 设置元素为相对定位 */
+      position: absolute; /* 设置元素为绝对定位 */
+      position: fixed; /* 设置元素为固定定位 */
+      position: sticky; /* 设置元素为粘性定位 */
+      top: 10px; /* 设置定位元素距离顶部 10 像素 */
+      right: 10px; /* 设置定位元素距离右侧 10 像素 */
+      bottom: 10px; /* 设置定位元素距离底部 10 像素 */
+      left: 10px; /* 设置定位元素距离左侧 10 像素 */
+      z-index: 10; /* 设置定位元素的层叠顺序 */
+      overflow: hidden; /* 隐藏超出元素范围的内容 */
+      opacity: 0.5; /* 设置元素整体透明度为 50% */
+      visibility: hidden; /* 隐藏元素但仍占据布局空间 */
+      visibility: visible; /* 让示例内容可见 */
+      cursor: pointer; /* 鼠标悬停时显示手型指针 */
+      transition: color 0.3s ease; /* 设置颜色变化时 0.3 秒平滑过渡 */
+      transform: translateY(-4px); /* 将元素向上移动 4 像素 */
+      transform: scale(1.05); /* 将元素放大到 1.05 倍 */
+      filter: blur(2px); /* 给元素添加 2 像素模糊效果 */
+      backdrop-filter: blur(8px); /* 给元素背后区域添加 8 像素模糊 */
+      animation: fadeIn 1s ease; /* 应用名为 fadeIn、持续 1 秒的动画 */
+      aspect-ratio: 16 / 9; /* 设置元素宽高比为 16 比 9 */
+      object-fit: cover; /* 让图片裁剪填充并保持比例 */
+      list-style: none; /* 去掉列表项前面的标记 */
+      vertical-align: middle; /* 设置行内元素垂直居中对齐 */
+    }
+  </style>
+</head>
+<body>
+  <div class="demo">buongiorno(早上好)</div>
+</body>
+</html>

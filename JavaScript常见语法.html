@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JavaScript 语法示例</title>
+</head>
+<body>
+  <div id="app">页面内容</div>
+
+  <script>
+    // 以下为 JavaScript 常用语法和 API 示例：每行后面的注释说明该行效果
+    let message = "buongiorno(早上好)"; // 声明可重新赋值的变量并保存字符串
+    const PI = 3.14; // 声明不可重新赋值的常量
+    var oldVar = 1; // 声明旧式变量，作用域为函数作用域
+    let num = 10; // 声明数字变量
+    let isReady = true; // 声明布尔变量
+    let nothing = null; // 声明空值
+    let notDefined; // 声明变量但未赋值，值为 undefined
+    let arr = [1, 2, 3]; // 声明数组
+    let obj = { name: "Tom", age: 18 }; // 声明对象
+    let sum = 1 + 2; // 加法运算，结果为 3
+    let diff = 5 - 2; // 减法运算，结果为 3
+    let product = 3 * 4; // 乘法运算，结果为 12
+    let quotient = 10 / 2; // 除法运算，结果为 5
+    let remainder = 10 % 3; // 取余运算，结果为 1
+    let power = 2 ** 3; // 幂运算，结果为 8
+    let isEqual = 1 === 1; // 严格相等比较，结果为 true
+    let isNotEqual = 1 !== 2; // 严格不相等比较，结果为 true
+    let andResult = true && false; // 逻辑与，结果为 false
+    let orResult = true || false; // 逻辑或，结果为 true
+    let notResult = !true; // 逻辑非，结果为 false
+    let text = `你好，${obj.name}`; // 模板字符串，插入变量值
+    console.log(message); // 在控制台输出变量值
+    console.info("信息"); // 在控制台输出信息
+    console.warn("警告"); // 在控制台输出警告
+    console.error("错误"); // 在控制台输出错误
+    if (num > 5) { console.log("大于5"); } // 条件判断，成立时执行大括号内代码
+    if (num > 5) { console.log("大于5"); } else { console.log("不大于5"); } // 条件判断二选一
+    let day = "周一"; switch (day) { case "周一": console.log("工作日"); break; default: console.log("其他"); } // 多分支判断
+    for (let i = 0; i < 3; i++) { console.log(i); } // 循环执行 3 次
+    let j = 0; while (j < 3) { j++; } // 条件为真时循环
+    let k = 0; do { k++; } while (k < 3); // 先执行一次再判断是否继续循环
+    for (const item of arr) { console.log(item); } // 遍历数组元素
+    for (const key in obj) { console.log(key); } // 遍历对象属性名
+    arr.forEach(item => console.log(item)); // 数组遍历并对每一项执行函数
+    let doubled = arr.map(item => item * 2); // 映射生成新数组，不修改原数组
+    let filtered = arr.filter(item => item > 1); // 过滤生成新数组，不修改原数组
+    let found = arr.find(item => item === 2); // 查找第一个满足条件的数组元素
+    let hasTwo = arr.includes(2); // 判断数组是否包含 2
+    let total = arr.reduce((a, b) => a + b, 0); // 累加数组元素，结果为 6
+    let joined = arr.join("-"); // 用 - 连接数组元素
+    let sliced = arr.slice(0, 2); // 截取数组前两个元素生成新数组，不修改原数组
+    let sorted = [3, 1, 2].sort((a, b) => a - b); // 数组升序排序
+    arr.push(4); // 向数组末尾添加元素，会修改原数组
+    arr.pop(); // 删除数组最后一个元素，会修改原数组
+    arr.unshift(0); // 向数组开头添加元素，会修改原数组
+    arr.shift(); // 删除数组第一个元素，会修改原数组
+    arr.splice(0, 1); // 从数组第 0 位删除 1 个元素，会修改原数组
+    function add(a, b) { return a + b; } // 声明普通函数并返回两数之和
+    const multiply = (a, b) => a * b; // 声明箭头函数并返回乘积
+    let addResult = add(2, 3); // 调用普通函数，结果为 5
+    let mulResult = multiply(2, 3); // 调用箭头函数，结果为 6
+    let objName = obj.name; // 读取对象属性
+    obj.age = 20; // 修改对象属性
+    obj.city = "北京"; // 新增对象属性
+    delete obj.city; // 删除对象属性
+    let keys = Object.keys(obj); // 获取对象所有属性名数组
+    let values = Object.values(obj); // 获取对象所有属性值数组
+    let entries = Object.entries(obj); // 获取对象键值对数组
+    let jsonText = JSON.stringify(obj); // 将对象转换为 JSON 字符串
+    let jsonObj = JSON.parse(jsonText); // 将 JSON 字符串转换为对象
+    let now = new Date(); // 创建当前日期时间对象
+    let year = now.getFullYear(); // 获取当前年份
+    let random = Math.random(); // 生成 0 到 1 之间的随机数
+    let rounded = Math.round(3.6); // 四舍五入，结果为 4
+    let maxNum = Math.max(1, 5, 3); // 取最大值，结果为 5
+    let minNum = Math.min(1, 5, 3); // 取最小值，结果为 1
+    let absNum = Math.abs(-5); // 取绝对值，结果为 5
+    let floorNum = Math.floor(3.9); // 向下取整，结果为 3
+    let ceilNum = Math.ceil(3.1); // 向上取整，结果为 4
+    let str = "Hello"; // 声明字符串
+    let upper = str.toUpperCase(); // 将字符串转换为大写
+    let lower = str.toLowerCase(); // 将字符串转换为小写
+    let trimmed = "  hi  ".trim(); // 去除字符串两端空格
+    let replaced = str.replace("H", "J"); // 替换字符串内容
+    let splitArr = "a,b,c".split(","); // 按逗号拆分为数组
+    let includesText = str.includes("ell"); // 判断字符串是否包含子串
+    let index = str.indexOf("l"); // 查找子串首次出现位置
+    let sub = str.substring(0, 2); // 截取字符串第 0 到 2 位
+    let repeatStr = "ab".repeat(3); // 重复字符串 3 次
+    setTimeout(() => { console.log("1秒后执行"); }, 1000); // 延迟 1 秒后执行一次
+    let timer = setInterval(() => { console.log("每隔1秒执行"); }, 1000); // 创建每隔 1 秒重复执行的定时器
+    clearInterval(timer); // 清除上面的重复定时器
+    let promise = new Promise((resolve) => { resolve("成功"); }); // 创建 Promise 并立即成功
+    promise.then(result => console.log(result)); // Promise 成功时执行回调
+    async function fetchData() { return "数据"; } // 声明异步函数
+    fetchData().then(data => console.log(data)); // 调用异步函数并处理返回结果
+    document.getElementById("app").textContent = message; // 获取元素并设置文本内容
+    document.querySelector("#app").style.color = "bisque"; // 获取元素并设置文字颜色
+    document.querySelector("#app").classList.add("active"); // 给元素添加类名
+    document.querySelector("#app").setAttribute("data-info", "demo"); // 设置元素属性
+    let appText = document.querySelector("#app").textContent; // 读取元素文本内容
+    document.querySelector("#app").addEventListener("click", () => { console.log("被点击"); }); // 给元素绑定点击事件
+    localStorage.setItem("name", "Tom"); // 将数据保存到本地存储
+    let savedName = localStorage.getItem("name"); // 从本地存储读取数据
+    localStorage.removeItem("name"); // 删除本地存储中的数据
+  </script>
+</body>
+</html>
